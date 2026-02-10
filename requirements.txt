@@ -1,2 +1,6 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
 scikit-learn
-matplotlib==3.7.2
